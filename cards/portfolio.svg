@@ -2,5 +2,5 @@
 <style>.f{animation:f .8s cubic-bezier(.2,.7,.2,1) backwards}@keyframes f{from{opacity:0;transform:translateY(10px)}}.f{animation-delay:.9s}.ar{animation:a 1.8s ease-in-out infinite}@keyframes a{50%{transform:translateX(10px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <g class="f"><rect x="1.5" y="1.5" width="397" height="341" rx="16" fill="#ffd400"/>
 <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" fill="#111111"><text x="28" y="120" font-size="19" font-weight="700" letter-spacing="3">PORTFOLIO</text>
-<text x="26" y="176" font-size="44" font-weight="800">Ver las 7</text><text x="26" y="226" font-size="44" font-weight="800">demos</text>
+<text x="26" y="176" font-size="44" font-weight="800">Ver las 8</text><text x="26" y="226" font-size="44" font-weight="800">demos</text>
 <text class="ar" x="28" y="296" font-size="46" font-weight="800">→</text></g></g></svg>
